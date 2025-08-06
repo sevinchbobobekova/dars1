@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+ 
+body{
+    background-color: #1d1a25;
+    color: #fff;
+    padding: 40px 60px;
+}
+
+.title{
+    color: gold;
+}
+
+.description{
+    margin-top: 20px;
+}
+
+ul{
+    background:#1a2b2d;
+    padding: 20px;
+    margin:  20px 0;
+    color: gold;
+    border-radius: 10px;
+}
+
+.box{
+    background: #1a2b2d;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid gold;
+}
+
+.box img{
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background: #1d1a25;
+    border: 2px solid gold;
+}
+
+.box .box-title {
+padding: 20px 0;
+font-size: 32px;
+font-weight: 900;
+}
+
